@@ -7,7 +7,7 @@ set refs-view    = date:relative-compact author:full ref commit-title
 set line-graphics     = utf-8
 set tab-size          = 4
 set ignore-case       = smart-case
-set mouse             = yes
+set mouse             = no
 set refresh-mode      = auto
 set vertical-split    = auto
 set split-view-height = 70%
@@ -41,7 +41,7 @@ bind generic Y @sh -c "printf '%s' %(commit) | pbcopy"
 # Diff lines and authors use the terminal's own red and green, warmer than 107.
 color default             default   default
 color cursor              default   238       bold
-color cursor-blur         default   238
+#color cursor-blur         default   238
 color title-focus         default   236       bold
 color title-blur          240       233
 color status              110       default
