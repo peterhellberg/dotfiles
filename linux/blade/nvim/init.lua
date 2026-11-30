@@ -39,6 +39,16 @@ vim.opt.sidescrolloff = 8
 vim.opt.startofline = false
 vim.opt.shortmess:append("filnxtToOFcC")
 
+local state = vim.fn.expand("~/.local/state/nvim")
+
+vim.fn.mkdir(state .. "/swap", "p")
+vim.opt.swapfile = true
+vim.opt.directory = state .. "/swap//"
+
+vim.fn.mkdir(state .. "/undo", "p")
+vim.opt.undofile = true
+vim.opt.undodir = state .. "/undo//"
+
 require('vim._core.ui2').enable({
   enable = true,
   msg = {
