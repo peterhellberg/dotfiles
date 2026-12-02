@@ -176,6 +176,16 @@ function run {
   fi
 }
 
+# Start ssh-agent (if needed) and load the key into the current shell.
+function sshup {
+  ssh-add -l >/dev/null 2>&1
+  case $? in
+    0) return ;;
+    1) ssh-add ;;
+    *) eval "$(ssh-agent -s)" >/dev/null && ssh-add ;;
+  esac
+}
+
 if [[ $TILIX_ID ]]; then
   source /etc/profile.d/vte-2.91.sh
 fi
