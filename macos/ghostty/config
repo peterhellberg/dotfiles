@@ -8,6 +8,10 @@ resize-overlay = never
 scrollbar = never
 mouse-scroll-multiplier = 1.0
 
+copy-on-select = clipboard
+clipboard-read = allow
+clipboard-write = allow
+
 # Window
 
 window-theme = dark
